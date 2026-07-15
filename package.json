@@ -1,0 +1,16 @@
+{
+  "name": "aa-automation-assignment",
+  "version": "1.0.0",
+  "description": "Automation Anywhere Community Edition - UI & API Automation using Playwright",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:uc2": "npx playwright test tests/usecase2/",
+    "test:report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Environment Variables (contains credentials - never push this)
+.env
+
+# Playwright output
+playwright-report/
+test-results/
